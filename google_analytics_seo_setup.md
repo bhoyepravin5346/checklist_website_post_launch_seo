@@ -3,13 +3,13 @@
 1. Verify Site is Live and Accessible
 
 # Checks for Accessibility:
-- https://bhumiindustrial.com
-- https://bhumiindustrial.com/robots.txt
-- https://bhumiindustrial.com/sitemap.xml
+- https://pravinbhoye.com            
+- https://pravinbhoye.com/robots.txt
+- https://pravinbhoye.com/sitemap.xml
 
 
 # Check All pages return 200 OK :
-- npx broken-link-checker https://bhumiindustrial.com
+- npx broken-link-checker https://pravinbhoye.com
 
 
 2. Set Up Google Search Console (Critical) 
@@ -66,7 +66,7 @@ javascript
 Step 3: Request Indexing for Homepage (1 minute)
 javascript
 1. Top search bar (at the very top of Search Console)
-2. Type: https://bhumiindustrial.com
+2. Type: https://pravinbhoye.com
 3. Press Enter
 4. Click "Request Indexing" button
 
